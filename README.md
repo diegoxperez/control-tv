@@ -34,8 +34,8 @@ Based on `BushlanovDev/android-tv-remote-control-desktop`, this fork adds the fo
 * **Expandable Remote UI:** Adds an expand button (`⤢`) in the top-right corner next to hide (`–`) to switch between the compact view and a full physical-remote layout.
   * Grayed-out buttons (`P.MODE`, `S.MODE`, `MOUSE`, `SUBPAGE`, `REVEAL`) are hardware-only functions and cannot be sent over Wi-Fi.
   * `TEXT`, `FAV`, `TV/RAD`, `REC`, `SOURCE`, and color buttons may be ignored depending on the TV model.
-* **Full Keyboard Typing:** Letter keys (including `ñ`) type directly on the TV in TV Mode; accented vowels are not sent.
-* **Function Key Mapping (`F1`–`F12`):** Mapped to match keyboard icons (with or without `Fn`):
+* **Full Keyboard Typing:** Letter keys type directly on the TV in TV Mode; accented vowels are not sent.
+* **Function Key Mapping (`F1`–`F12`):** :
   * `F1`: Home | `F2`: Program Guide | `F3`: Search | `F4`: YouTube Music
   * `F5`: Play/Pause | `F6` / `F7`: Previous / Next | `F8` / `F9`: Volume Down / Up
   * `F10`: Mute | `F11`: Input / Source (HDMI, TV) | `F12`: Menu
