@@ -1,0 +1,13 @@
+aiofiles==25.1.0
+androidtvremote2==0.3.1
+cffi==2.1.1
+cryptography==50.0.0
+ifaddr==0.2.0
+protobuf==7.36.0
+pycparser==3.0
+PyQt5==5.15.11
+PyQt5-Qt5==5.15.2
+PyQt5_sip==12.19.0
+qasync==0.28.0
+zeroconf==0.150.0
+pynput==1.8.1

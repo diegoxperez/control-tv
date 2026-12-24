@@ -1,0 +1,39 @@
+﻿CONTROL TV - QUE HACE CADA TECLA
+
+Ctrl + Alt + T ... Activar o salir del MODO TV
+
+Estas teclas solo funcionan en MODO TV:
+
+MOVERSE
+  Flechas ........ Arriba, abajo, izquierda, derecha
+  Enter .......... OK
+  Esc ............ Atras / Salir
+
+TECLAS F (segun su dibujo, sirven con o sin Fn)
+  F1  casa ....... Inicio
+  F2  sobre ...... Guia de programacion (no hay correo en el TV)
+  F3  lupa ....... Buscar
+  F4  musica ..... YouTube Music
+  F5  play ....... Pausa / reproducir
+  F6  anterior ... Anterior
+  F7  siguiente .. Siguiente
+  F8  volumen - .. Bajar volumen
+  F9  volumen + .. Subir volumen
+  F10 silencio ... Silencio
+  F11 pantalla ... Fuente (HDMI, TV...)
+  F12 lista ...... Menu
+
+OTRAS
+  Re Pag ......... Canal siguiente
+  Av Pag ......... Canal anterior
+  Insert ......... Informacion (Display)
+  Pausa .......... Encender o apagar
+
+ESCRIBIR (por ejemplo, en el buscador de YouTube)
+  A - Z, enie .... Letras
+  0 - 9 .......... Numeros (tambien el teclado numerico)
+  Espacio ........ Espacio
+  Borrar ......... Borrar una letra
+  , . - .......... Coma, punto, guion
+
+Con Ctrl, Alt o la tecla Windows presionados, la PC funciona normal.
