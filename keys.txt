@@ -1,0 +1,39 @@
+﻿TV CONTROL - WHAT EACH KEY DOES
+
+Ctrl + Alt + T ... Enter or exit TV MODE
+
+These keys only function in TV MODE:
+
+NAVIGATION
+Arrows ......... Up, down, left, right
+Enter .......... OK
+Esc ............ Back / Exit
+
+FUNCTION KEYS (F-keys) (depending on the icon, they work with or without the Fn key)
+F1  (house) .... Home
+F2  (envelope) . Program Guide (there is no email on the TV)
+F3  (magnifying glass) . Search
+F4  (music) .... YouTube Music
+F5  (play) ..... Play / Pause
+F6  (previous) . Previous
+F7  (next) ..... Next
+F8  (vol -) .... Decrease volume
+F9  (vol +) .... Increase volume
+F10 (mute) ..... Mute
+F11 (screen) ... Source (HDMI, TV, etc.)
+F12 (list) ..... Menu
+
+OTHER KEYS
+Page Up ........ Next channel
+Page Down ...... Previous channel
+Insert ......... Information (Display)
+Pause .......... Turn on or off
+
+TYPING (e.g., in the YouTube search bar)
+A - Z, ñ ....... Letters
+0 - 9 .......... Numbers (numeric keypad also works)
+Space .......... Space
+Delete/Backspace . Delete a character
+, . - .......... Comma, period, hyphen
+
+When the Ctrl, Alt, or Windows key is held down, the PC functions normally.
